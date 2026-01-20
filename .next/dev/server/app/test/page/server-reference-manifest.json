@@ -1,0 +1,20 @@
+{
+  "node": {
+    "001952a5b2aaf5b0df0df78d393d4e78a19c145d9d": {
+      "workers": {
+        "app/test/page": {
+          "moduleId": "[project]/.next-internal/server/app/test/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/test/page.jsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "default",
+          "filename": "src/app/test/page.jsx"
+        }
+      },
+      "layer": {
+        "app/test/page": "rsc"
+      },
+      "exportedName": "default",
+      "filename": "src/app/test/page.jsx"
+    }
+  },
+  "edge": {}
+}

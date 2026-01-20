@@ -1,0 +1,335 @@
+[00:00:00.775] Server  LOG     ✓ Ready in 559ms
+[00:00:05.660] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:00:05.661] Server  LOG     Server params.id: undefined
+[00:00:05.668] Server  ERROR   ⨯ Error: Project ID is required!
+[00:00:06.128] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.128] Browser ERROR   uncaughtError: Error: Project ID is required!
+[00:00:08.435] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:10.241] Server  LOG     ✓ Compiled in 82ms
+[00:01:12.712] Server  ERROR   ⨯ TypeError: supabase.from is not a function
+[00:01:12.798] Server  ERROR   ⨯ TypeError: supabase.from is not a function
+[00:01:13.009] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:13.009] Browser ERROR   uncaughtError: TypeError: supabase.from is not a function
+[00:01:31.824] Server  LOG     ✓ Compiled in 14ms
+[00:01:32.884] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:39.308] Server  ERROR   ⨯ TypeError: supabase.from is not a function
+[00:02:39.334] Server  ERROR   ⨯ TypeError: supabase.from is not a function
+[00:02:40.026] Browser ERROR   uncaughtError: TypeError: supabase.from is not a function
+[00:02:44.894] Server  LOG     ✓ Compiled in 110ms
+[00:02:45.026] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:02:45.026] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:02:59.731] Server  ERROR   ⨯ ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+
+
+
+./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+
+
+[00:02:59.850] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:02:59.850] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:00.429] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:00.429] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:00.625] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:00.625] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:01.010] Browser ERROR   uncaughtError: Error: ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+
+
+[00:03:01.230] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:01.230] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:01.230] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:01.230] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
+Export createProjectServer doesn't exist in target module
+  2 |
+  3 | import { useState } from "react";
+> 4 | import { createProjectServer } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import Link from "next/link";
+  6 |
+  7 | export default function ProjectsPageClient({ initialProjects }) {
+
+The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
+Did you mean to import createProjectClient?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/app/projects/ProjectsPageClient.jsx
+    ./src/app/projects/page.jsx
+[00:03:21.253] Server  LOG     ✓ Compiled in 36ms
+[00:03:22.486] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:01.689] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:04:01.690] Server  LOG     Server params.id: undefined
+[00:04:01.701] Server  ERROR   ⨯ Error: Project ID is required!
+[00:04:01.850] Browser ERROR   uncaughtError: Error: Project ID is required!
+[00:09:03.027] Browser ERROR   ./src/app/projects/[id]/page.jsx:3:1
+Export getTasksByProjectId doesn't exist in target module
+  1 | // src/app/projects/[id]/page.jsx
+  2 | import { getProjectById } from "@/actions/project.actions";
+> 3 | import { getTasksByProjectId } from "@/actions/project.actions";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import ProjectDetailClient from "./ProjectDetailClient";
+  5 |
+  6 | export default async function ProjectDetailPage({ params }) {
+
+The export getTasksByProjectId was not found in module [project]/src/actions/project.actions.js [app-rsc] (ecmascript).
+Did you mean to import getProjectById?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+[00:10:44.005] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:10:44.028] Server  LOG     ✓ Compiled in 30ms
+[00:10:44.198] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:10:44.199] Server  LOG     Server params.id: undefined
+[00:10:44.206] Server  ERROR   ⨯ Error: Project ID is required!
+[00:10:44.564] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:45.211] Browser ERROR   uncaughtError: Error: Project ID is required!
+[00:11:00.803] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:02.222] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:11:02.223] Server  LOG     Server params.id: undefined
+[00:11:02.227] Server  ERROR   ⨯ Error: Project ID is required!
+[00:11:02.362] Browser ERROR   uncaughtError: Error: Project ID is required!
+[00:12:31.309] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:55.399] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:56.771] Server  LOG     ✓ Compiled in 8ms
+[00:14:59.251] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:04.815] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:15:04.815] Server  LOG     Server params.id: undefined
+[00:15:04.820] Server  ERROR   ⨯ Error: Project ID is required!
+[00:15:04.952] Browser ERROR   uncaughtError: Error: Project ID is required!
+[00:16:41.218] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
