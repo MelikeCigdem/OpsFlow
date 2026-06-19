@@ -1,5 +1,3 @@
-import { supabaseServer } from "./supabaseServer";
-
 // Bu sadece örnek, NextAuth veya Clerk ile değiştir
 export function useUser() {
   // server-side user fetch edilebilir

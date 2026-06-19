@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/melikecigdem/Desktop/OpsFlow/src/lib/supabaseServer.js"],"sourcesContent":["// \"use server\"; \n// import { createClient } from '@supabase/supabase-js';\n\n\n// export function getSupabaseServer() {\n//   if (!process.env.SUPABASE_SERVICE_ROLE_KEY) {\n//     throw new Error('SUPABASE_SERVICE_ROLE_KEY is missing!');\n//   }\n\n//   return createClient(\n//     process.env.NEXT_PUBLIC_SUPABASE_URL,\n//     process.env.SUPABASE_SERVICE_ROLE_KEY\n//   );\n// }\n\n\n\"use server\"; // sadece server-side çalışacak\n\nimport { createClient } from \"@supabase/supabase-js\";\n\n// Bu client sadece server-side CRUD için\nexport const supabaseServer = createClient(\n  process.env.NEXT_PUBLIC_SUPABASE_URL,\n  process.env.SUPABASE_SERVICE_ROLE_KEY\n);\n"],"names":[],"mappings":"AAAA,iBAAiB;AACjB,wDAAwD;AAGxD,wCAAwC;AACxC,kDAAkD;AAClD,gEAAgE;AAChE,MAAM;AAEN,yBAAyB;AACzB,4CAA4C;AAC5C,4CAA4C;AAC5C,OAAO;AACP,IAAI;;;;;;AAKJ;;;;AAGO,MAAM,iBAAiB,IAAA,8LAAY,gFAExC,QAAQ,GAAG,CAAC,yBAAyB"}},
-    {"offset": {"line": 34, "column": 0}, "map": {"version":3,"sources":["file:///Users/melikecigdem/Desktop/OpsFlow/.next-internal/server/app/projects/page/actions.js%20%28server%20actions%20loader%29"],"sourcesContent":["export {supabaseServer as '7ff6b67ed25503da93d23499bdbad1836110e7b465'} from 'ACTIONS_MODULE0'\n"],"names":[],"mappings":";AAAA"}}]
-}

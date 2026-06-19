@@ -57,22 +57,25 @@ __turbopack_context__.s([
     ()=>ProjectDetailPage
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
+// src/app/projects/[id]/page.jsx
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$actions$2f$project$2e$actions$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/actions/project.actions.js [app-rsc] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$projects$2f5b$id$5d2f$ProjectDetailClient$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/app/projects/[id]/ProjectDetailClient.jsx [app-rsc] (ecmascript)");
 ;
 ;
 ;
+;
 async function ProjectDetailPage({ params }) {
-    const { id } = params;
-    if (!id) throw new Error("Project ID missing!");
+    const { id } = await params;
+    console.log("Server params.id:", id);
+    if (!id) throw new Error("Project ID is required!");
     const project = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$actions$2f$project$2e$actions$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getProjectById"])(id);
-    const tasks = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$actions$2f$project$2e$actions$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getTasksByProject"])(id);
+    const tasks = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$actions$2f$project$2e$actions$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getTasksByProjectId"])(id);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$projects$2f5b$id$5d2f$ProjectDetailClient$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
         project: project,
         tasks: tasks
     }, void 0, false, {
         fileName: "[project]/src/app/projects/[id]/page.jsx",
-        lineNumber: 12,
+        lineNumber: 15,
         columnNumber: 10
     }, this);
 }

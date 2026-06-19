@@ -1,5 +1,412 @@
 {
-  "node": {},
+  "node": {
+    "001ca8cd9a71c2285559fc5f35e31a2fa267ef301d": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjectsClient",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjectsClient",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjectsClient",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser",
+        "app/projects/[id]/page": "rsc",
+        "app/projects/page": "rsc"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "getProjectsClient"
+    },
+    "00fb66437dece309e9b2091d348c72010a0c617767": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getTasksClientAll",
+          "filename": "src/actions/task.actions.js"
+        },
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getTasksClientAll",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser",
+        "app/tasks/[id]/page": "rsc"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "getTasksClientAll"
+    },
+    "00176aaa985a11d73c4b3b3309a6330629dcc283fa": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjectsServer",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjectsServer",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "rsc",
+        "app/projects/page": "rsc"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "getProjectsServer"
+    },
+    "007f361fa6d9aeb22457725a2500b8740a6d6f58df": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjects",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjects",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "rsc",
+        "app/projects/page": "rsc"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "getProjects"
+    },
+    "403da3ab6929f7859156503a557d2352a7bbbdd3da": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "updateProjectClient",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "updateProjectClient",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "action-browser",
+        "app/projects/page": "rsc"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "updateProjectClient"
+    },
+    "40403045ae1043d87a2594ba920bce76d127d1738e": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getTasksByProjectId",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getTasksByProjectId",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "rsc",
+        "app/projects/page": "rsc"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "getTasksByProjectId"
+    },
+    "4045c6cd92a4b5d1a524310c43adda67b4b88cce18": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteProjectClient",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteProjectClient",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "action-browser",
+        "app/projects/page": "action-browser"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "deleteProjectClient"
+    },
+    "40b774e340a9a5f02c13d7c50de58f63e3a673f86f": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createProjectClient",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createProjectClient",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "rsc",
+        "app/projects/page": "rsc"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "createProjectClient"
+    },
+    "40b94fafd273f89fcc116aed2a1294075ac7583ad9": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createProjectServer",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createProjectServer",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "rsc",
+        "app/projects/page": "action-browser"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "createProjectServer"
+    },
+    "40e59024ce5eb087e98639328c620946dad3e99e9a": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjectById",
+          "filename": "src/actions/project.actions.js"
+        },
+        "app/projects/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getProjectById",
+          "filename": "src/actions/project.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "rsc",
+        "app/projects/page": "rsc"
+      },
+      "filename": "src/actions/project.actions.js",
+      "exportedName": "getProjectById"
+    },
+    "40764745f8570ca11e9eb1f996437f116c8a7a5158": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteTaskClient",
+          "filename": "src/actions/task.actions.js"
+        },
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteTaskClient",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "action-browser",
+        "app/tasks/[id]/page": "action-browser"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "deleteTaskClient"
+    },
+    "40d633aebe48fab262af9941ac251283ce3b32bfaa": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/projects/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/project.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createTaskClient",
+          "filename": "src/actions/task.actions.js"
+        },
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createTaskClient",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/projects/[id]/page": "action-browser",
+        "app/tasks/[id]/page": "rsc"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "createTaskClient"
+    },
+    "4055a9679bf1be805176d370746379de644c8a73ba": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getTasks",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "rsc"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "getTasks"
+    },
+    "405c4ddaf12bf4c968257c17a0976a4de06058835f": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "updateTaskClient",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "action-browser"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "updateTaskClient"
+    },
+    "4086a57f53f6d3e76a74a3c5e168578a5a8491a8fa": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getTasksClient",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "rsc"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "getTasksClient"
+    },
+    "4093a3861b1636807337280326f7e524e0fbedd146": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createTask",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "rsc"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "createTask"
+    },
+    "40ba616f8999318ed96d3d143c4b4974946eec3378": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createTaskServer",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "rsc"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "createTaskServer"
+    },
+    "40c7ad9717f8cc30912935afbdafa2a8574046d078": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getTaskById",
+          "filename": "src/actions/task.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "rsc"
+      },
+      "filename": "src/actions/task.actions.js",
+      "exportedName": "getTaskById"
+    },
+    "405a93181babdd73e7bfd218c2ed7e853e22c62d62": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCommentsByTaskId",
+          "filename": "src/actions/comment.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "action-browser"
+      },
+      "filename": "src/actions/comment.actions.js",
+      "exportedName": "getCommentsByTaskId"
+    },
+    "406b42faebcb26e823c26ffd5d0b9ce3beb77dbeb0": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createComment",
+          "filename": "src/actions/comment.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "action-browser"
+      },
+      "filename": "src/actions/comment.actions.js",
+      "exportedName": "createComment"
+    },
+    "407a4013829e8d14dee87030bad66ee8c2081afdae": {
+      "workers": {
+        "app/tasks/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/tasks/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/actions/task.actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/actions/comment.actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteComment",
+          "filename": "src/actions/comment.actions.js"
+        }
+      },
+      "layer": {
+        "app/tasks/[id]/page": "action-browser"
+      },
+      "filename": "src/actions/comment.actions.js",
+      "exportedName": "deleteComment"
+    }
+  },
   "edge": {},
-  "encryptionKey": "bDELmWtQObGMLvDxYr82AD/BCmfKQ/bZYgH2g7gULvU="
+  "encryptionKey": "si1IvJqPJzOwYGqxcKYVUk4kL0gD+x6DLP2YjilDLR4="
 }

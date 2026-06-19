@@ -4,7 +4,7 @@ import { getTasksByProjectId } from "@/actions/project.actions";
 import ProjectDetailClient from "./ProjectDetailClient";
 
 export default async function ProjectDetailPage({ params }) {
-  const id = params?.id;
+  const { id } = await params;
   console.log("Server params.id:", id);
 
   if (!id) throw new Error("Project ID is required!");

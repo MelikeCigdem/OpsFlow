@@ -34,3 +34,17 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+
+
+Projenin amacı:
+
+Bir ekibin projelerini ve görevlerini takip etmesi. Hangi görev kime atanmış, hangi projede ne durumda — bunları tek bir yerden yönetmek.
+
+Nasıl kullanılır:
+
+Kullanıcılar (/users) → Önce ekip üyelerini ekle (isim, email, rol)
+Projeler (/projects) → Bir proje oluştur (örn: "Website Yenileme", "Mobil Uygulama")
+Görevler (/tasks) → Projeye görev ekle, ekip üyesine ata (örn: "Login sayfası tasarımı" → Melike'ye atandı)
+Dashboard (/dashboard) → Tüm projelerin ve görevlerin özetini gör

@@ -1,335 +1,692 @@
-[00:00:00.775] Server  LOG     ✓ Ready in 559ms
-[00:00:05.660] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:00:05.661] Server  LOG     Server params.id: undefined
-[00:00:05.668] Server  ERROR   ⨯ Error: Project ID is required!
-[00:00:06.128] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:06.128] Browser ERROR   uncaughtError: Error: Project ID is required!
-[00:00:08.435] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:01:10.241] Server  LOG     ✓ Compiled in 82ms
-[00:01:12.712] Server  ERROR   ⨯ TypeError: supabase.from is not a function
-[00:01:12.798] Server  ERROR   ⨯ TypeError: supabase.from is not a function
-[00:01:13.009] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:01:13.009] Browser ERROR   uncaughtError: TypeError: supabase.from is not a function
-[00:01:31.824] Server  LOG     ✓ Compiled in 14ms
-[00:01:32.884] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:02:39.308] Server  ERROR   ⨯ TypeError: supabase.from is not a function
-[00:02:39.334] Server  ERROR   ⨯ TypeError: supabase.from is not a function
-[00:02:40.026] Browser ERROR   uncaughtError: TypeError: supabase.from is not a function
-[00:02:44.894] Server  LOG     ✓ Compiled in 110ms
-[00:02:45.026] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
+[00:00:00.530] Server  WARN    ⚠ Turbopack's filesystem cache has been deleted because we previously detected an internal error in Turbopack. Builds or page loads may be slower as a result.
+[00:00:00.642] Server  LOG     ✓ Ready in 472ms
+[00:04:10.998] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:11.459] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:01:23.295] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:01:27.148] Browser WARN    MUI Grid: The `item` prop has been removed and is no longer necessary. You can safely remove it.
 
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
-Did you mean to import createProjectClient?
+[02:01:27.148] Browser WARN    MUI Grid: The `xs` prop has been removed. See https://mui.com/material-ui/migration/upgrade-to-grid-v2/ for migration instructions.
+
+[02:01:27.148] Browser WARN    MUI Grid: The `sm` prop has been removed. See https://mui.com/material-ui/migration/upgrade-to-grid-v2/ for migration instructions.
+
+[02:01:27.148] Browser WARN    MUI Grid: The `md` prop has been removed. See https://mui.com/material-ui/migration/upgrade-to-grid-v2/ for migration instructions.
+
+[02:01:34.800] Server  LOG     Server params.id: "941a4ba9-5174-4fe1-9d28-7ad5b62221e6"
+[02:01:35.692] Browser ERROR   In HTML, %s cannot be a descendant of <%s>.
+This will cause a hydration error.%s <div> p 
+
+  ...
+    <List sx={{...}}>
+      <MuiList-root as="ul" className="MuiList-ro..." ref={null} ownerState={{sx:{...}, ...}} sx={{...}}>
+        <Insertion>
+        <ul className="MuiList-ro...">
+          <ListItem secondaryAction={<ForwardRef(IconButton)>} sx={{mb:1,border:"1...", ...}}>
+            <MuiListItem-root as="li" ref={function useForkRef.useMemo} ownerState={{...}} className="MuiListIte..." ...>
+              <Insertion>
+              <li className="MuiListIte..." ref={function useForkRef.useMemo}>
+                <ListItemText primary={<LinkComponent>} secondary={<ForwardRef(Chip)>}>
+                  <MuiListItemText-root className="MuiListIte..." ref={null} ownerState={{primary:true, ...}}>
+                    <Insertion>
+                    <div className="MuiListIte...">
+                      <Typography>
+                      <Typography variant="body2" color="textSecondary" className="MuiListIte..." ref={null} ...>
+                        <MuiTypography-root as="p" ref={null} className="MuiTypogra..." ...>
+                          <Insertion>
+>                         <p
+>                           className="MuiTypography-root MuiTypography-body2 MuiListItemText-secondary mui-1a1whku-Mu..."
+>                           style={{}}
+>                         >
+                            <Chip label="TODO" size="small" sx={{...}}>
+                              <MuiChip-root as="div" onClick={function Chip.Chip.useSlot} ...>
+                                <Insertion>
+>                               <div
+>                                 onClick={function Chip.Chip.useSlot}
+>                                 onKeyDown={function Chip.Chip.useSlot}
+>                                 onKeyUp={function Chip.Chip.useSlot}
+>                                 disabled={undefined}
+>                                 tabIndex={undefined}
+>                                 className="MuiChip-root MuiChip-filled MuiChip-sizeSmall MuiChip-colorDefault MuiChi..."
+>                                 ref={function useForkRef.useMemo}
+>                               >
+                ...
+
+[02:01:35.692] Browser ERROR   <%s> cannot contain a nested %s.
+See this log for the ancestor stack trace. p <div>
+[02:01:35.692] Browser WARN    GoTrueClient@sb-lunnhgixpwdstzszvnho-auth-token:1 (2.91.0) 2026-06-17T10:42:46.778Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+[02:01:39.933] Browser LOG     {"assigned_to":"0fcac15c-3df7-41f8-9371-fc300620fd06","created_at":"2026-06-17T07:29:13.11722","id":"cd3e441e-5af6-4632-a9fc-6b8e43ff88cc","project_id":"941a4ba9-5174-4fe1-9d28-7ad5b62221e6","status":"TODO","title":"OpsFlow Görev 1 deneme görev"}
+[02:01:39.933] Browser LOG     {"assigned_to":"0fcac15c-3df7-41f8-9371-fc300620fd06","created_at":"2026-06-17T07:29:13.11722","id":"cd3e441e-5af6-4632-a9fc-6b8e43ff88cc","project_id":"941a4ba9-5174-4fe1-9d28-7ad5b62221e6","status":"TODO","title":"OpsFlow Görev 1 deneme görev"}
+[02:04:22.643] Server  LOG     ✓ Compiled in 156ms
+[02:04:22.972] Browser WARN    GoTrueClient@sb-lunnhgixpwdstzszvnho-auth-token:2 (2.91.0) 2026-06-17T10:45:33.959Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+[02:08:07.063] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.065] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.066] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.074] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.076] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.077] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.084] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.088] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.095] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.100] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.104] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.106] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.108] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.110] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.113] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.115] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.118] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.120] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.124] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.126] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.127] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.129] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.132] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.141] Server  ERROR   ⨯ ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[02:08:07.143] Server  LOG     ✓ Compiled in 233ms
+[02:08:07.485] Browser ERROR   ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Module not found: Can't resolve '@/actions/comment.actions'
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+Import map: aliased to relative './src/actions/comment.actions' inside of [project]/
+
+Import trace:
+  Server Component:
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+
+https://nextjs.org/docs/messages/module-not-found
+[02:08:35.391] Server  LOG     ✓ Compiled in 136ms
+[02:08:36.485] Browser ERROR   ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Export createComment doesn't exist in target module
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
+
+The export createComment was not found in module [project]/src/actions/comment.actions.js [app-client] (ecmascript).
+The module has no exports at all.
 All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
 
 Import trace:
   Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:02:45.026] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+[02:08:36.485] Browser ERROR   ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Export createComment doesn't exist in target module
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
 
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
-Did you mean to import createProjectClient?
+The export createComment was not found in module [project]/src/actions/comment.actions.js [app-ssr] (ecmascript).
+The module has no exports at all.
 All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
 
 Import trace:
   Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:02:59.731] Server  ERROR   ⨯ ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+[02:08:36.485] Browser ERROR   ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Export deleteComment doesn't exist in target module
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
 
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
-Did you mean to import createProjectClient?
+The export deleteComment was not found in module [project]/src/actions/comment.actions.js [app-client] (ecmascript).
+The module has no exports at all.
 All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
 
 Import trace:
   Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+[02:08:36.485] Browser ERROR   ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Export deleteComment doesn't exist in target module
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
 
-
-
-./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
-Did you mean to import createProjectClient?
+The export deleteComment was not found in module [project]/src/actions/comment.actions.js [app-ssr] (ecmascript).
+The module has no exports at all.
 All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
 
 Import trace:
   Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+[02:08:36.485] Browser ERROR   ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Export getCommentsByTaskId doesn't exist in target module
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
 
-
-[00:02:59.850] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
-Did you mean to import createProjectClient?
+The export getCommentsByTaskId was not found in module [project]/src/actions/comment.actions.js [app-client] (ecmascript).
+The module has no exports at all.
 All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
 
 Import trace:
   Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:02:59.850] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+[02:08:36.485] Browser ERROR   ./src/app/tasks/[id]/TaskDetailClient.jsx:7:1
+Export getCommentsByTaskId doesn't exist in target module
+   5 | import { deleteTaskClient, updateTaskClient } from "@/actions/task.actions";
+   6 | import { getUsersClient } from "@/actions/user.actions";
+>  7 | import { getCommentsByTaskId, createComment, deleteComment } from "@/actions/comment.actions";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 | import {
+   9 |   Box, Typography, Button, Card, CardContent,
+  10 |   Select, MenuItem, FormControl,
 
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
-Did you mean to import createProjectClient?
+The export getCommentsByTaskId was not found in module [project]/src/actions/comment.actions.js [app-ssr] (ecmascript).
+The module has no exports at all.
 All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
 
 Import trace:
   Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:00.429] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:00.429] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:00.625] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:00.625] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:01.010] Browser ERROR   uncaughtError: Error: ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-
-
-[00:03:01.230] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:01.230] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:01.230] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-client] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:01.230] Browser ERROR   ./src/app/projects/ProjectsPageClient.jsx:4:1
-Export createProjectServer doesn't exist in target module
-  2 |
-  3 | import { useState } from "react";
-> 4 | import { createProjectServer } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  5 | import Link from "next/link";
-  6 |
-  7 | export default function ProjectsPageClient({ initialProjects }) {
-
-The export createProjectServer was not found in module [project]/src/actions/project.actions.js [app-ssr] (ecmascript).
-Did you mean to import createProjectClient?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-
-Import trace:
-  Server Component:
-    ./src/app/projects/ProjectsPageClient.jsx
-    ./src/app/projects/page.jsx
-[00:03:21.253] Server  LOG     ✓ Compiled in 36ms
-[00:03:22.486] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:01.689] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:04:01.690] Server  LOG     Server params.id: undefined
-[00:04:01.701] Server  ERROR   ⨯ Error: Project ID is required!
-[00:04:01.850] Browser ERROR   uncaughtError: Error: Project ID is required!
-[00:09:03.027] Browser ERROR   ./src/app/projects/[id]/page.jsx:3:1
-Export getTasksByProjectId doesn't exist in target module
-  1 | // src/app/projects/[id]/page.jsx
-  2 | import { getProjectById } from "@/actions/project.actions";
-> 3 | import { getTasksByProjectId } from "@/actions/project.actions";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import ProjectDetailClient from "./ProjectDetailClient";
-  5 |
-  6 | export default async function ProjectDetailPage({ params }) {
-
-The export getTasksByProjectId was not found in module [project]/src/actions/project.actions.js [app-rsc] (ecmascript).
-Did you mean to import getProjectById?
-All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
-[00:10:44.005] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:10:44.028] Server  LOG     ✓ Compiled in 30ms
-[00:10:44.198] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:10:44.199] Server  LOG     Server params.id: undefined
-[00:10:44.206] Server  ERROR   ⨯ Error: Project ID is required!
-[00:10:44.564] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:10:45.211] Browser ERROR   uncaughtError: Error: Project ID is required!
-[00:11:00.803] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:11:02.222] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:11:02.223] Server  LOG     Server params.id: undefined
-[00:11:02.227] Server  ERROR   ⨯ Error: Project ID is required!
-[00:11:02.362] Browser ERROR   uncaughtError: Error: Project ID is required!
-[00:12:31.309] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:14:55.399] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:14:56.771] Server  LOG     ✓ Compiled in 8ms
-[00:14:59.251] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:15:04.815] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:15:04.815] Server  LOG     Server params.id: undefined
-[00:15:04.820] Server  ERROR   ⨯ Error: Project ID is required!
-[00:15:04.952] Browser ERROR   uncaughtError: Error: Project ID is required!
-[00:16:41.218] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+    ./src/app/tasks/[id]/TaskDetailClient.jsx
+    ./src/app/tasks/[id]/page.jsx
+[02:08:43.485] Browser WARN    GoTrueClient@sb-lunnhgixpwdstzszvnho-auth-token:3 (2.91.0) 2026-06-17T10:49:53.571Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
